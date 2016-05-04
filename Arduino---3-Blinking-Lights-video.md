@@ -1,0 +1,1 @@
+[3 Blinking Lights video](https://github.com/adolbashian/MTEC2280/blob/master/Arduino%20-%203%20Blinking%20Lights.mp4)
