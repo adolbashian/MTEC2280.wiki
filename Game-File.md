@@ -1,1 +1,1 @@
-[JumpnDie.py](https://github.com/adolbashian/MTEC2280/blob/master/JumpnDie.py)
+https://github.com/adolbashian/MTEC2280/blob/master/JumpnDie.py
