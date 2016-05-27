@@ -1,1 +1,0 @@
-[Calc.py](https://github.com/adolbashian/MTEC2280/blob/master/Calc.py)
